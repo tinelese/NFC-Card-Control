@@ -8,9 +8,9 @@
 
 **Choose the right access card at the reader. Keep your Xiaomi Wallet controls.**
 
-[![Release](https://img.shields.io/github/v/release/tinelese/NFC-Card-Control?color=08796e)](https://github.com/tinelese/NFC-Card-Control/releases/latest) [![Build and test](https://github.com/tinelese/NFC-Card-Control/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/tinelese/NFC-Card-Control/actions/workflows/ci.yml) ![Android](https://img.shields.io/badge/Android-13%2B-08796e) ![LSPosed](https://img.shields.io/badge/LSPosed-API%20102-08796e) [![License](https://img.shields.io/badge/Apache%202.0-with%20Commons%20Clause-365b60)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/tinelese/NFC-Card-Control?color=08796e)](https://github.com/tinelese/NFC-Card-Control/releases/latest) [![Build and test](https://github.com/tinelese/NFC-Card-Control/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/tinelese/NFC-Card-Control/actions/workflows/ci.yml) ![Android](https://img.shields.io/badge/Android-13%2B-08796e) [![LSPosed](https://img.shields.io/badge/LSPosed-API%20102-08796e)](https://modules.lsposed.org/module/io.github.tinelese.nfccardcontrol/) [![License](https://img.shields.io/badge/Apache%202.0-with%20Commons%20Clause-365b60)](LICENSE)
 
-[Download APK](https://github.com/tinelese/NFC-Card-Control/releases/latest) &nbsp; · &nbsp; [Install](docs/INSTALLATION.md) &nbsp; · &nbsp; [Compatibility](docs/COMPATIBILITY.md) &nbsp; · &nbsp; [FAQ](docs/FAQ.md) &nbsp; · &nbsp; [Report an issue](https://github.com/tinelese/NFC-Card-Control/issues/new/choose)
+[Download APK](https://github.com/tinelese/NFC-Card-Control/releases/latest) &nbsp; · &nbsp; [LSPosed repository](https://modules.lsposed.org/module/io.github.tinelese.nfccardcontrol/) &nbsp; · &nbsp; [Install](docs/INSTALLATION.md) &nbsp; · &nbsp; [Compatibility](docs/COMPATIBILITY.md) &nbsp; · &nbsp; [FAQ](docs/FAQ.md) &nbsp; · &nbsp; [Report an issue](https://github.com/tinelese/NFC-Card-Control/issues/new/choose)
 
 </div>
 

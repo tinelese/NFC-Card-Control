@@ -8,9 +8,9 @@
 
 **靠近读卡器时自动选卡，随时可以在小米钱包手动切换。**
 
-[![Release](https://img.shields.io/github/v/release/tinelese/NFC-Card-Control?color=08796e)](https://github.com/tinelese/NFC-Card-Control/releases/latest) [![Build and test](https://github.com/tinelese/NFC-Card-Control/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/tinelese/NFC-Card-Control/actions/workflows/ci.yml) ![Android](https://img.shields.io/badge/Android-13%2B-08796e) ![LSPosed](https://img.shields.io/badge/LSPosed-API%20102-08796e) [![License](https://img.shields.io/badge/Apache%202.0-with%20Commons%20Clause-365b60)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/tinelese/NFC-Card-Control?color=08796e)](https://github.com/tinelese/NFC-Card-Control/releases/latest) [![Build and test](https://github.com/tinelese/NFC-Card-Control/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/tinelese/NFC-Card-Control/actions/workflows/ci.yml) ![Android](https://img.shields.io/badge/Android-13%2B-08796e) [![LSPosed](https://img.shields.io/badge/LSPosed-API%20102-08796e)](https://modules.lsposed.org/module/io.github.tinelese.nfccardcontrol/) [![License](https://img.shields.io/badge/Apache%202.0-with%20Commons%20Clause-365b60)](LICENSE)
 
-[下载 APK](https://github.com/tinelese/NFC-Card-Control/releases/latest) &nbsp; · &nbsp; [安装指南](docs/INSTALLATION.md) &nbsp; · &nbsp; [兼容性](docs/COMPATIBILITY.md) &nbsp; · &nbsp; [常见问题](docs/FAQ.md) &nbsp; · &nbsp; [问题反馈](https://github.com/tinelese/NFC-Card-Control/issues/new/choose)
+[下载 APK](https://github.com/tinelese/NFC-Card-Control/releases/latest) &nbsp; · &nbsp; [LSPosed 模块市场](https://modules.lsposed.org/module/io.github.tinelese.nfccardcontrol/) &nbsp; · &nbsp; [安装指南](docs/INSTALLATION.md) &nbsp; · &nbsp; [兼容性](docs/COMPATIBILITY.md) &nbsp; · &nbsp; [常见问题](docs/FAQ.md) &nbsp; · &nbsp; [问题反馈](https://github.com/tinelese/NFC-Card-Control/issues/new/choose)
 
 </div>
 
