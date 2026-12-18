@@ -1,0 +1,8 @@
+<resources>
+    <item name="native_material_binding" type="id" />
+    <item name="ui_click_action" type="id" />
+    <item name="ui_toggle_action" type="id" />
+    <item name="ui_motion" type="id" />
+    <item name="learning_details_toggle" type="id" />
+    <item name="learning_signals" type="id" />
+</resources>

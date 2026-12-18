@@ -1,0 +1,38 @@
+name: 智能选卡反馈
+description: 排查选卡、动画和学习问题
+title: "[智能选卡反馈] "
+body:
+  - type: markdown
+    attributes:
+      value: 请使用 A、B 代替卡名。请勿上传原始日志、地点、卡号、无线标识、真实设备标识或未脱敏截图。
+  - type: textarea
+    id: item0
+    attributes:
+      label: 机型、系统、钱包版本与版本码、模块版本及框架 API
+    validations:
+      required: true
+  - type: textarea
+    id: item1
+    attributes:
+      label: 简洁刷卡、智能选卡开关与学习情况
+    validations:
+      required: true
+  - type: textarea
+    id: item2
+    attributes:
+      label: 每次靠近前的卡、目标卡以及手动操作
+    validations:
+      required: true
+  - type: textarea
+    id: item3
+    attributes:
+      label: 逐次记录激活、动画、重开后的卡和门禁结果
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私检查
+      options:
+        - label: 已移除个人信息与敏感标识
+          required: true

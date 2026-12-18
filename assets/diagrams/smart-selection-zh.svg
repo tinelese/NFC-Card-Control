@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="490" viewBox="0 0 1060 490" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,Noto Sans CJK SC,Microsoft YaHei,sans-serif" role="img" aria-labelledby="title">
+<title id="title">一次靠近，三种选卡结果</title>
+<defs>
+<linearGradient id="night" x2="1" y2="1">
+<stop stop-color="#05292e"/>
+<stop offset=".65" stop-color="#08393a"/>
+<stop offset="1" stop-color="#062b35"/>
+</linearGradient>
+<linearGradient id="teal" x2=".6" y2="1">
+<stop stop-color="#09635c"/>
+<stop offset="1" stop-color="#07504c"/>
+</linearGradient>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+<path fill="none" d="M2 1l6 4l-6 4" stroke="#77cbbd" stroke-width="1.8"/>
+</marker>
+</defs>
+<rect width="1060" height="490" rx="28" fill="url(#night)"/>
+<path d="M1040 0Q1000 93 1060 110" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<path d="M1012 0Q972 93 1060 155" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<path d="M984 0Q944 93 1060 200" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<path d="M956 0Q916 93 1060 245" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<path d="M928 0Q888 93 1060 290" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<path d="M900 0Q860 93 1060 335" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<path d="M872 0Q832 93 1060 380" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<path d="M844 0Q804 93 1060 425" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<path d="M816 0Q776 93 1060 470" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<text x="38" y="54" font-size="29" font-weight="700" text-anchor="start" letter-spacing="0" fill="#f4fffd">一次靠近，三种选卡结果</text>
+<text x="1019" y="51" font-size="16" font-weight="700" text-anchor="end" letter-spacing="2" fill="#89f4d5">01   /   NFC</text>
+<path d="M38 78H1022" stroke="#346162" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="36" y="102" width="296" height="90" rx="20" fill="#113f43" stroke="#346768"/>
+<g transform="translate(53 132)">
+<path d="M2 8q0 -4 4 -4h16q4 0 4 4v12q0 4 -4 4H6q-4 0 -4 -4ZM2 11H26M7 18h5" stroke="#89f4d5" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="97" y="138" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#f4fffd">钱包状态</text>
+<text x="97" y="167" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0" fill="#b6d8d9">候选资格 · 手动选择</text>
+<rect x="36" y="212" width="296" height="90" rx="20" fill="#113f43" stroke="#346768"/>
+<g transform="translate(53 242)">
+<path d="M2 14h6l5 -11l4 22l4 -11h5" stroke="#89f4d5" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="97" y="248" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#f4fffd">读卡器请求</text>
+<text x="97" y="277" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0" fill="#b6d8d9">请求目标 · 完整度</text>
+<rect x="36" y="322" width="296" height="90" rx="20" fill="#113f43" stroke="#346768"/>
+<g transform="translate(53 352)">
+<path d="M14 26C13 25 4 17 4 11A10 10 0 0 1 24 11C24 17 15 25 14 26M10 11a4 4 0 1 1 8 0a4 4 0 1 1 -8 0" stroke="#89f4d5" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="97" y="358" font-size="23" font-weight="650" text-anchor="start" letter-spacing="0" fill="#f4fffd">本地场景</text>
+<text x="97" y="387" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0" fill="#b6d8d9">现场时效 · 历史关联</text>
+<path d="M332 147H349Q365 147 365 163V351Q365 367 349 367H332" stroke="#77cbbd" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M332 257H395" stroke="#77cbbd" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<rect x="398" y="130" width="264" height="254" rx="26" fill="url(#teal)" stroke="#41a495"/>
+<g transform="translate(516 155)">
+<path d="M2 8L14 2L26 8L14 14ZM2 14L14 20L26 14M2 20L14 26L26 20" stroke="#89f4d5" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="530" y="222" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#f4fffd">判断目标卡</text>
+<path d="M426 242H634" stroke="#5aa69b" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="530" y="279" font-size="20" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#d6fff2">优先尊重手选</text>
+<text x="530" y="313" font-size="20" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#d6fff2">交叉核对证据</text>
+<text x="530" y="347" font-size="20" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#d6fff2">提交前复核本次感应</text>
+<path d="M662 257H696M696 257V163Q696 147 712 147H725M696 257V351Q696 367 712 367H725" stroke="#77cbbd" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M712 147h13" stroke="#77cbbd" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M696 257H725" stroke="#77cbbd" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<rect x="728" y="102" width="296" height="90" rx="20" fill="#10373b" stroke="#346768"/>
+<text x="751" y="138" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0" fill="#f4fffd">保持当前卡</text>
+<text x="751" y="167" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0" fill="#b6d8d9">目标已激活或冲突未解</text>
+<rect x="728" y="212" width="296" height="90" rx="20" fill="#104644" stroke="#346768"/>
+<text x="751" y="248" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0" fill="#89f4d5">切换并确认</text>
+<text x="751" y="277" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0" fill="#b6d8d9">芯片回读或有效原生记录</text>
+<rect x="728" y="322" width="296" height="90" rx="20" fill="#10373b" stroke="#346768"/>
+<text x="751" y="358" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0" fill="#ffe3a3">有限尝试</text>
+<text x="751" y="387" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0" fill="#b6d8d9">仅限符合条件的普通门卡</text>
+<g transform="translate(39 438)">
+<path d="M2 14a12 12 0 1 1 24 0a12 12 0 1 1 -24 0M14 7v8l5 2" stroke="#89f4d5" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="83" y="459" font-size="20" font-weight="500" text-anchor="start" letter-spacing="0" fill="#b6d8d9">离场 350 毫秒至 12 秒再靠近</text>
+<text x="1019" y="459" font-size="20" font-weight="600" text-anchor="end" letter-spacing="0" fill="#89f4d5">每轮最长 45 秒   /   不按定时器轮换</text></svg>

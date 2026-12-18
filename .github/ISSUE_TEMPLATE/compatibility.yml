@@ -1,0 +1,32 @@
+name: 兼容性记录
+description: 登记一套设备与系统组合
+title: "[兼容性记录] "
+body:
+  - type: markdown
+    attributes:
+      value: 请使用 A、B 代替卡名。请勿上传原始日志、地点、卡号、无线标识、真实设备标识或未脱敏截图。
+  - type: textarea
+    id: item0
+    attributes:
+      label: 机型、系统、钱包版本与版本码、模块版本及框架 API
+    validations:
+      required: true
+  - type: textarea
+    id: item1
+    attributes:
+      label: 安装、作用域和连接结果
+    validations:
+      required: true
+  - type: textarea
+    id: item2
+    attributes:
+      label: 手动双向切换、简洁开关与实际门禁结果
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私检查
+      options:
+        - label: 已移除个人信息与敏感标识
+          required: true

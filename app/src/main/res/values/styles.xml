@@ -1,0 +1,52 @@
+<resources>
+    <style name="AppThemeLight" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#176B64</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">#E9EFF2</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:windowSplashScreenBackground">#0C4947</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="android:windowAnimationStyle">@style/PageAnimation</item>
+    </style>
+    <style name="AppTheme" parent="@style/AppThemeLight" />
+    <style name="ChoiceDialogMotion" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@anim/dialog_enter</item>
+        <item name="android:windowExitAnimation">@anim/dialog_exit</item>
+    </style>
+    <style name="AppThemeDark" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#91DFCD</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowBackground">#102428</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:windowSplashScreenBackground">#0C4947</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="android:windowAnimationStyle">@style/PageAnimation</item>
+    </style>
+    <style name="MainLaunchThemeLight" parent="@style/AppThemeLight">
+        <item name="android:windowSplashScreenBackground">#E9EFF2</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/launch_empty</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Activity</item>
+    </style>
+    <style name="MainLaunchThemeDark" parent="@style/AppThemeDark">
+        <item name="android:windowSplashScreenBackground">#102428</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/launch_empty</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Activity</item>
+    </style>
+    <style name="MainLaunchTheme" parent="@style/MainLaunchThemeLight" />
+    <style name="PageAnimation" parent="android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/page_enter</item>
+        <item name="android:activityOpenExitAnimation">@anim/page_exit</item>
+        <item name="android:activityCloseEnterAnimation">@anim/page_enter</item>
+        <item name="android:activityCloseExitAnimation">@anim/page_exit</item>
+    </style>
+</resources>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="471" viewBox="0 0 1060 471" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,Noto Sans CJK SC,Microsoft YaHei,sans-serif" role="img" aria-labelledby="title">
+<title id="title">What a tap can teach</title>
+<defs>
+<linearGradient id="night" x2="1" y2="1">
+<stop stop-color="#05292e"/>
+<stop offset=".65" stop-color="#08393a"/>
+<stop offset="1" stop-color="#062b35"/>
+</linearGradient>
+<linearGradient id="teal" x2=".6" y2="1">
+<stop stop-color="#09635c"/>
+<stop offset="1" stop-color="#07504c"/>
+</linearGradient>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+<path fill="none" d="M2 1l6 4l-6 4" stroke="#77cbbd" stroke-width="1.8"/>
+</marker>
+</defs>
+<rect width="1060" height="471" rx="28" fill="url(#night)"/>
+<path d="M1040 0Q1000 93 1060 110" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<path d="M1012 0Q972 93 1060 155" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<path d="M984 0Q944 93 1060 200" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<path d="M956 0Q916 93 1060 245" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<path d="M928 0Q888 93 1060 290" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<path d="M900 0Q860 93 1060 335" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<path d="M872 0Q832 93 1060 380" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<path d="M844 0Q804 93 1060 425" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<path d="M816 0Q776 93 1060 470" fill="none" stroke="#98f0db" opacity=".09" stroke-width="1.6"/>
+<text x="38" y="54" font-size="29" font-weight="700" text-anchor="start" letter-spacing="0" fill="#f4fffd">What a tap can teach</text>
+<text x="1019" y="51" font-size="16" font-weight="700" text-anchor="end" letter-spacing="2" fill="#89f4d5">02   /   LOCAL</text>
+<path d="M38 78H1022" stroke="#346162" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="37" y="100" width="986" height="65" rx="18" fill="url(#teal)" stroke="#33877d"/>
+<g transform="translate(61 118)">
+<path d="M2 14h6l5 -11l4 22l4 -11h5" stroke="#89f4d5" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="110" y="140" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0" fill="#f4fffd">Freeze the scene at tap time</text>
+<text x="995" y="139" font-size="20" font-weight="500" text-anchor="end" letter-spacing="0" fill="#c1f8e8">Check freshness   ·   Remove duplicate reports</text>
+<path d="M530 165V190H191Q181 190 181 201V215" stroke="#77cbbd" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M530 190H869Q879 190 879 201V215" stroke="#77cbbd" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M530 190V215" stroke="#77cbbd" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<rect x="37" y="218" width="288" height="164" rx="20" fill="#113f43" stroke="#346768"/>
+<g transform="translate(167 235)">
+<path d="M8 14l4 4l8 -9M2 14a12 12 0 1 1 24 0a12 12 0 1 1 -24 0" stroke="#89f4d5" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="181" y="295" font-size="23" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#89f4d5">Parsed success</text>
+<text x="181" y="328" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#f4fffd">Learn a trusted sample</text>
+<text x="181" y="355" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#b6d8d9">from valid measurements</text>
+<rect x="386" y="218" width="288" height="164" rx="20" fill="#113f43" stroke="#346768"/>
+<g transform="translate(516 235)">
+<path d="M2 14a12 12 0 1 1 24 0a12 12 0 1 1 -24 0M14 7v8l5 2" stroke="#ffe3a3" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="530" y="295" font-size="23" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#ffe3a3">Result unknown</text>
+<text x="530" y="328" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#f4fffd">Retain an observation</text>
+<text x="530" y="355" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#b6d8d9">Seek independent support</text>
+<rect x="735" y="218" width="288" height="164" rx="20" fill="#113f43" stroke="#346768"/>
+<g transform="translate(865 235)">
+<path d="M5 5L23 23M23 5L5 23" stroke="#ffbda9" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="879" y="295" font-size="23" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#ffbda9">Parsed failure</text>
+<text x="879" y="328" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#f4fffd">Correct recent evidence</text>
+<text x="879" y="355" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#b6d8d9">Skip a positive sample</text>
+<g transform="translate(40 411)">
+<path d="M2 8L14 2L26 8L14 14ZM2 14L14 20L26 14M2 20L14 26L26 20" stroke="#89f4d5" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="86" y="433" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0" fill="#89f4d5">Local history   /   Review, correct or clear</text>
+<text x="1019" y="433" font-size="20" font-weight="500" text-anchor="end" letter-spacing="0" fill="#b6d8d9">Activation alone adds no sample</text></svg>

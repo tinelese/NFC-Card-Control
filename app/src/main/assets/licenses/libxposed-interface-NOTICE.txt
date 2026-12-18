@@ -1,0 +1,16 @@
+libxposed Interface 102.0.0
+io.github.libxposed:interface:102.0.0
+
+Project: libxposed/service
+Publisher: libxposed
+License: Apache License 2.0
+Project URL: https://github.com/libxposed/service
+License source: https://raw.githubusercontent.com/libxposed/service/102.0.0/LICENSE
+
+This component is included as a runtime dependency of libxposed Service in
+NFC 卡片控制. The accompanying license is the complete, unmodified LICENSE
+from the upstream 102.0.0 tag.
+
+Publication metadata:
+https://repo.maven.apache.org/maven2/io/github/libxposed/interface/102.0.0/interface-102.0.0.pom
+https://repo.maven.apache.org/maven2/io/github/libxposed/interface/102.0.0/interface-102.0.0.module

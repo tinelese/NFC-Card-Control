@@ -1,0 +1,26 @@
+name: 功能建议
+description: 描述需求与使用场景
+title: "[功能建议] "
+body:
+  - type: markdown
+    attributes:
+      value: 请使用 A、B 代替卡名。请勿上传原始日志、地点、卡号、无线标识、真实设备标识或未脱敏截图。
+  - type: textarea
+    id: item0
+    attributes:
+      label: 日常场景与当前困难
+    validations:
+      required: true
+  - type: textarea
+    id: item1
+    attributes:
+      label: 期望行为与边界
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私检查
+      options:
+        - label: 已移除个人信息与敏感标识
+          required: true
